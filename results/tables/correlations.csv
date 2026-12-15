@@ -1,0 +1,3 @@
+analysis,statistic,value,n_countries
+Levels,"corr(urban share, log GDP pc PPP), 2023",0.73,150
+Rates,"corr(change in urban share, avg growth), 1990-2023",0.22,148

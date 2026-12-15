@@ -1,0 +1,13 @@
+urban_series,direction,lags,F_p_value,n_years
+dU,growth -> urbanisation,1,0.4688,65
+dU,growth -> urbanisation,2,0.6024,65
+dU,growth -> urbanisation,3,0.8835,65
+dU,urbanisation -> growth,1,0.0003,65
+dU,urbanisation -> growth,2,0.0058,65
+dU,urbanisation -> growth,3,0.0195,65
+ddU,growth -> urbanisation,1,0.7593,64
+ddU,growth -> urbanisation,2,0.6351,64
+ddU,growth -> urbanisation,3,0.4327,64
+ddU,urbanisation -> growth,1,0.6402,64
+ddU,urbanisation -> growth,2,0.7415,64
+ddU,urbanisation -> growth,3,0.0261,64

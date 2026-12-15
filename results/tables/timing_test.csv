@@ -1,0 +1,3 @@
+hypothesis,coef,std_err,p_value,coef_std,ci95_low_std,ci95_high_std,n_obs,n_countries
+H1: past growth -> urbanisation,0.0078,0.0033,0.0189,0.0693,0.0115,0.1272,1235,154
+H2: past urbanisation -> growth,-0.0473,0.3856,0.9025,-0.0059,-0.101,0.0891,1235,154
